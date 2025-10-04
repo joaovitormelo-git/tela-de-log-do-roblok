@@ -1,0 +1,88 @@
+/* Define o estilo para o corpo da página e o fundo */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Arial', sans-serif; /* Fonte padrão */
+    /* Coloque o link da imagem de fundo que você quer usar */
+    background-image: url('https://w.forfun.com/fetch/5c/5c2225f17178c93a055c5c0d540ec229.jpeg');
+    background-size: cover; /* Faz a imagem cobrir toda a tela */
+    background-position: center; /* Centraliza a imagem */
+    display: flex;
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    align-items: center; /* Centraliza o conteúdo verticalmente */
+}
+
+/* Estilo do contêiner de login (a caixa central) */
+.login-container {
+    background-color: rgba(30, 30, 30, 0.75); /* Fundo preto semi-transparente */
+    padding: 25px 40px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+/* Estilo do logo */
+.logo img {
+    width: 180px; /* Tamanho do logo */
+    margin-bottom: 25px;
+    filter: brightness(0) invert(1); /* Deixa o logo branco */
+}
+
+/* Estilo dos campos de texto (input) */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background-color: #111; /* Fundo escuro para o campo */
+    color: white; /* Texto branco */
+    font-size: 16px;
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
+
+.input-group input::placeholder {
+    color: #888; /* Cor do texto de exemplo (placeholder) */
+}
+
+/* Estilo geral dos botões */
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* Estilo específico do botão principal "Entrar" */
+.btn-login {
+    background-color: #00A2FF;
+    color: white;
+}
+
+/* Estilo do botão secundário */
+.btn-secondary {
+    background-color: #4A4A4A;
+    color: white;
+}
+
+/* Estilo do link de recuperação de senha */
+.forgot-link {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    display: block; /* Faz o link ocupar a linha inteira */
+    margin-top: 15px;
+}
+
+.forgot-link:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
